@@ -1,0 +1,15 @@
+{
+  "title": "Example episode",
+  "description": "Synthetic dialogue example",
+  "locale": "en-US",
+  "voices": {
+    "Host": "Zephyr",
+    "Guest": "Kore"
+  },
+  "lines": [
+    { "speaker": "Host", "text": "Welcome to the example episode." },
+    { "speaker": "Guest", "text": "Today we are discussing how to structure a synthetic dialogue." },
+    { "stage": "[SHORT MUSIC CUE]" },
+    { "speaker": "Host", "text": "Let's get started." }
+  ]
+}

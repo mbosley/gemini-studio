@@ -1,0 +1,9 @@
+[project]
+name = "infocard-gen"
+version = "0.1.0"
+description = "Visual-brief-to-image tooling for Gemini-oriented workflows"
+requires-python = ">=3.10"
+dependencies = [
+  "google-genai>=1.0.0",
+  "pillow>=10.0.0",
+]
